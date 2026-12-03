@@ -1,4 +1,4 @@
-const { add, subtract, multiply, divide } = require("../src/calculator");
+const { add, subtract, multiply, divide, squareNumber, squareRoot } = require("../src/calculator");
 
 describe("Calculator", () => {
   test("add two numbers", () => {
@@ -22,4 +22,12 @@ describe("Calculator", () => {
       "Cannot divide by zero, use a valid number",
     );
   });
+
+  test("should square a number correctly", () => {
+    expect(squareNumber(5)).toBe(25);
+  });
+
+  test("should return the square root of a number correctly", () => {
+    expect(squareRoot(25)).toBe(5);
+  })
 });
