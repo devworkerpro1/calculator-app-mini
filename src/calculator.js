@@ -19,4 +19,12 @@ function divide(x, y) {
   return x / y;
 }
 
-module.exports = { add, subtract, multiply, divide };
+function squareNumber(x) {
+  return x * x;
+}
+
+function squareRoot(x) {
+  return Math.sqrt(x);
+}
+
+module.exports = { add, subtract, multiply, divide, squareNumber, squareRoot };
